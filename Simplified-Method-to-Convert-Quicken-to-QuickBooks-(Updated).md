@@ -1,7 +1,6 @@
 Earlier, QuickBooks and Quickens were under Intuit but later decided to split up. It led to a bit of chaos for users of both parties. They had to choose which software they would like to use for their accounting needs. The major cause of concern was that a lot of users had been using these applications for years and thus, switching on a different software would mean that they would have to lose all the data. Currently, there exist two methods to convert Quicken's data to Quickbooks. The first one was to use the Quickens converter, and the other was to convert directly to QuickBooks Desktop. Let's look at both the ways in detail:- 
 
-Do you want to [Convert Quicken to QuickBooks](https://dataservicesolutions.com/blog/how-to-convert-quicken-to-quickbooks-desktop-or-online/)? Reach out to an expert, and they will guide you with the easiest way to do it. Just call at xxxxxx. 
-
+Do you want to [Convert Quicken to QuickBooks](https://dataservicesolutions.com/blog/how-to-convert-quicken-to-quickbooks-desktop-or-online/)? Reach out to an expert, and they will guide you with the easiest way to do it. 
 ## Ways to Convert Quicken to QuickBooks
 There are two ways to convert Quicken to QuickBooks, as mentioned above. While Quicken converter is a separate application, you can use a utility from QBD to convert it directly from the application. Let’s look at these methods in detail.    
 
@@ -27,6 +26,6 @@ For this method, users are not required to download a separate application. You 
 * Choose the Quicken file (.QDF) that you wish to convert. 
 * The Conversion utility will help you out with further conversion steps. 
 
-### **Conclusion!! **
+### Conclusion!! 
 So now we hope you know how to convert Quicken to QuickBooks. These two methods should be enough for you, but if you are still unable to do so or need any kind of help, reach out to an expert and they will provide you with the required assistance. 
 
