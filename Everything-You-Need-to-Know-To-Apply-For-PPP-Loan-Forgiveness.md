@@ -1,6 +1,6 @@
 Everyone is well aware of the potential losses and inconveniences that the Covid-19 could cause. In order to compensate for such types of losses, our national govt has introduced the Payroll Protection Programme. The main motive of this program is to provide small businesses with the eight-weeks of cash flow assistance. The small businesses might use these funds for different purposes such as mortgage interest payments, rent and lease payments, and utilities. The scheme ended on May 31, 2021, existing borrowers are still eligible for PPP. While the corporations were obliged to repay the government loans, several asked for and received loan forgiveness. You can also use QuickBooks to track PPP loan forgiveness and keep track of your finances. Read this entire post to know more details about how to apply for PPP loan forgiveness. 
 
-`Are you looking for immediate help to [Record PPP Loan Forgiveness in Quickbooks](https://dataservicesolutions.com/blog/best-tutorial-how-to-record-ppp-loan-forgiveness-in-quickbooks/)? Connect with our experts and get all answers to your queries within the least time possible. `
+`Are you looking for immediate help to Record PPP Loan Forgiveness in QuickBooks? Connect with our experts and get all answers to your queries within the least time possible. `
 
 ## Stepwise Instructions to apply for PPP loan forgiveness 
 After receiving all of the loan proceeds that they wanted, a borrower might apply for loan forgiveness. You can apply for the loan at any moment until it matures. If debtors do not seek forgiveness within 10 months of the end of the covered term, their PPP loan payments will no longer be deferred, and they will be responsible for paying their PPP lender directly.
@@ -29,4 +29,4 @@ Your lender will notify you of the review and the SBA's decision if the SBA deci
 
 
 ## Looking For Any Additional Help!!
-So, here we end our blog and hope that the steps listed above will help you to apply and record PPP loan forgiveness in QuickBooks. If you still have any query, please consult with one of our professionals.
+So, here we end our blog and hope that the steps listed above will help you to apply and [Record PPP Loan Forgiveness in QuickBooks](https://dataservicesolutions.com/blog/best-tutorial-how-to-record-ppp-loan-forgiveness-in-quickbooks/). If you still have any query, please consult with one of our professionals.
